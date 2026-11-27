@@ -118,4 +118,4 @@ cd syn
 ## Author
 
 **Rawan Mansour Abdelrahman Abdelkader** designed, verified and documented this project.
-GitHub: [RawanAbdelkader272](https://github.com/RawanAbdelkader272) · Email: rawan.abdelkader2722@gmail.com
+Email: rawan.abdelkader2722@gmail.com
