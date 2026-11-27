@@ -4,7 +4,7 @@ A 4-lane fixed-point (Q1.15) multiply-accumulate unit in synthesizable SystemVer
 
 📄 **Full documentation: [`CMAC_doc.pdf`](CMAC_doc.pdf)**. It covers the arithmetic, the RTL architecture, the UVM methodology, the verification plan, the complete coverage analysis and the Vivado synthesis flow. This README covers only what you need to run the project.
 
-![CMAC top-level architecture](figures/fig01_cmac_architecture.png)
+![CMAC top-level architecture](fig01_cmac_architecture.png)
 
 ## Highlights
 
