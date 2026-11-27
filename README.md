@@ -49,8 +49,6 @@ A 4-lane fixed-point (Q1.15) multiply-accumulate unit in synthesizable SystemVer
 │   ├── py/, tests/       independent Python model and cross-check tests
 │   └── run_model_tests.py
 ├── syn/                  Vivado out-of-context flow (300 MHz, XCZU7EV)
-├── figures/              report figures (src/make_figures.py regenerates them)
-└── paper/                LaTeX source of CMAC_doc.pdf
 ```
 
 ## Requirements
