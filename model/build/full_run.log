@@ -1,0 +1,26 @@
+CMAC_N_RANDOM=1000000 python3 tests/test_model.py
+test_len_err_flag (__main__.TestMaxLen.test_len_err_flag) ... ok
+test_worst_case_fits_48_bits (__main__.TestMaxLen.test_worst_case_fits_48_bits)
+65 535 products of +2^31 (3M lane 0) fit; 65 536 would not. ... ok
+test_ignored_fields (__main__.TestRandomPackets.test_ignored_fields)
+FMT-01 / FMT-02 on the models: ignored inputs have no effect, unused outputs are 0. ... ok
+test_preadder_extremes (__main__.TestRandomPackets.test_preadder_extremes)
+The 3M pre-adder limits of vplan cp_preadd_extreme, in both complex modes. ... ok
+test_random (__main__.TestRandomPackets.test_random) ... ok
+test_all_shifts_modes (__main__.TestRounding.test_all_shifts_modes) ... ok
+test_clamp_must_not_be_50 (__main__.TestRounding.test_clamp_must_not_be_50)
+Spec 6.3 note: clamping SHIFT to 50 would be wrong; 51 is safe. ... ok
+test_rounding_induced_overflow (__main__.TestRounding.test_rounding_induced_overflow)
+q = 32767 is in range, but q + 1 is not (cp_round_ovf). ... ok
+test_ex1_cplx (__main__.TestSpecExamples.test_ex1_cplx) ... ok
+test_ex2_rounding_ties (__main__.TestSpecExamples.test_ex2_rounding_ties) ... ok
+test_ex3_v0_bug_case (__main__.TestSpecExamples.test_ex3_v0_bug_case) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 370.933s
+
+OK
+
+  random: 1000000 packets (41243877 beats) agree, seed 1, 364.9 s
+
+  rounding: 132848 shift/round/saturate cases agree (SHIFT 0..63)
