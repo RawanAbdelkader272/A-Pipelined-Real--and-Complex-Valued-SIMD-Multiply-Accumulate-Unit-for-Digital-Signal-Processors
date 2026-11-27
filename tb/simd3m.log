@@ -1,0 +1,139 @@
+# vsim -sv_lib cmac_model work.tb_top -classdebug -uvmcontrol=all -coverage -onfinish stop -l simd3m.log -GMULT_ARCH=1 
+# Start time: 14:22:21 on Nov 27,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading sv_std.std
+# Loading work.cmac_pkg(fast)
+# Loading work.cmac_if(fast)
+# Loading work.csr_if(fast)
+# Loading work.cmac_int_if(fast)
+# Loading work.cmac_shared_pkg(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.csr_seq_item_pkg(fast)
+# Loading work.csr_corner_sequence_pkg(fast)
+# Loading work.cmac_reg_block_pkg(fast)
+# Loading work.csr_status_sequence_pkg(fast)
+# Loading work.csr_cfg_sequence_pkg(fast)
+# Loading work.csr_access_sequence_pkg(fast)
+# Loading work.cmac_seq_item_pkg(fast)
+# Loading work.cmac_directed_sequence_pkg(fast)
+# Loading work.cmac_main_sequence_pkg(fast)
+# Loading work.cmac_reset_sequence_pkg(fast)
+# Loading work.cmac_int_seq_item_pkg(fast)
+# Loading work.cmac_int_coverage_collector_pkg(fast)
+# Loading work.csr_coverage_collector_pkg(fast)
+# Loading work.cmac_pkt_item_pkg(fast)
+# Loading work.cmac_pkt_coverage_collector_pkg(fast)
+# Loading work.cmac_coverage_collector_pkg(fast)
+# Loading work.cmac_config_obj_pkg(fast)
+# Loading work.cmac_dpi_pkg(fast)
+# Loading work.cmac_scoreboard_pkg(fast)
+# Loading work.cmac_int_monitor_pkg(fast)
+# Loading work.cmac_int_config_obj_pkg(fast)
+# Loading work.cmac_int_agent_pkg(fast)
+# Loading work.csr_reg_adapter_pkg(fast)
+# Loading work.csr_sequencer_pkg(fast)
+# Loading work.csr_monitor_pkg(fast)
+# Loading work.csr_driver_pkg(fast)
+# Loading work.csr_config_obj_pkg(fast)
+# Loading work.csr_agent_pkg(fast)
+# Loading work.cmac_sequencer_pkg(fast)
+# Loading work.cmac_monitor_pkg(fast)
+# Loading work.cmac_driver_pkg(fast)
+# Loading work.cmac_agent_pkg(fast)
+# Loading work.cmac_env_pkg(fast)
+# Loading work.cmac_test_pkg(fast)
+# Loading work.tb_top_sv_unit(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading .\cmac_model.dll
+# Loading C:/questasim64_2021.1/uvm-1.1d\win64\uvm_dpi.dll
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(all)
+# UVM_INFO @ 0: reporter [RNTST] Running test cmac_test...
+# UVM_INFO cmac_test.sv(104) @ 0: uvm_test_top [run_phase] Phase 1: reset
+# **************************************************************************
+# * Questa UVM Transaction Recording Turned ON.                            *
+# * recording_detail has been set.                                         *
+# *  To turn off, set 'recording_detail' to off:                           *
+# * uvm_config_db#(int)            ::set(null, "", "recording_detail", 0); *
+# * uvm_config_db#(uvm_bitstream_t)::set(null, "", "recording_detail", 0); *
+# **************************************************************************
+# UVM_INFO cmac_test.sv(109) @ 30: uvm_test_top [run_phase] Phase 2: registers (reset values, bit-bash, access types, back to back)
+# UVM_INFO @ 30: reporter@@hw_reset_seq [STARTING_SEQ] 
+# 
+# Starting hw_reset_seq sequence...
+# 
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 30: reporter@@hw_reset_seq [uvm_reg_hw_reset_seq] Verifying reset value of register ral.beat_cnt in map "ral.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 60: reporter@@hw_reset_seq [uvm_reg_hw_reset_seq] Verifying reset value of register ral.status in map "ral.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 90: reporter@@hw_reset_seq [uvm_reg_hw_reset_seq] Verifying reset value of register ral.cfg in map "ral.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 120: reporter@@hw_reset_seq [uvm_reg_hw_reset_seq] Verifying reset value of register ral.hwcfg in map "ral.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 150: reporter@@hw_reset_seq [uvm_reg_hw_reset_seq] Verifying reset value of register ral.id in map "ral.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 200: reporter@@hw_reset_seq [uvm_reg_hw_reset_seq] Verifying reset value of register ral.result_cnt in map "ral.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_bit_bash_seq.svh(126) @ 250: reporter@@bit_bash_seq [uvm_reg_bit_bash_seq] Verifying bits in register ral.cfg in map "ral.default_map"...
+# UVM_INFO cmac_test.sv(120) @ 23490: uvm_test_top [run_phase] Phase 3: spec examples
+# UVM_INFO cmac_test.sv(125) @ 24390: uvm_test_top [run_phase] Phase 4: random traffic
+# UVM_INFO cmac_test.sv(130) @ 675880: uvm_test_top [run_phase] Phase 5: corner operands
+# UVM_INFO cmac_test.sv(135) @ 697630: uvm_test_top [run_phase] Phase 6: rounding, saturation, every SHIFT
+# UVM_INFO cmac_test.sv(142) @ 769170: uvm_test_top [run_phase] Phase 7: backpressure
+# UVM_INFO cmac_test.sv(163) @ 1139710: uvm_test_top [run_phase] Phase 8: throughput
+# UVM_INFO cmac_test.sv(170) @ 1240290: uvm_test_top [run_phase] Phase 9: CFG writes during traffic
+# UVM_INFO cmac_test.sv(178) @ 1258720: uvm_test_top [run_phase] Phase 10: STATUS and counters
+# UVM_INFO cmac_test.sv(191) @ 1286580: uvm_test_top [run_phase] Phase 11: long packets
+# UVM_INFO cmac_test.sv(204) @ 8495960: uvm_test_top [run_phase] Phase 12: LEN_ERR set and W1C clear in the same cycle
+# UVM_INFO cmac_directed_sequence.sv(191) @ 9151430: uvm_test_top.env.cmac_agt.sqr@@directed_seq [len_err_w1c] STATUS.LEN_ERR clear starts 8 cycles after TLAST
+# UVM_INFO cmac_test.sv(213) @ 9151450: uvm_test_top [run_phase] Phase 13: random resets
+# UVM_INFO cmac_test.sv(225) @ 9178110: uvm_test_top [run_phase] Phase 14: reset corners
+# UVM_INFO cmac_test.sv(241) @ 9179610: uvm_test_top [run_phase] Phase 15: drain
+# UVM_INFO cmac_test.sv(247) @ 9180040: uvm_test_top [run_phase] Stimulus Generation End
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 9180040: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO cmac_scoreboard.sv(379) @ 9180040: uvm_test_top.env.cmac_sb [SB] Correct results:        4550
+# UVM_INFO cmac_scoreboard.sv(380) @ 9180040: uvm_test_top.env.cmac_sb [SB] Failed results:         0
+# UVM_INFO cmac_scoreboard.sv(381) @ 9180040: uvm_test_top.env.cmac_sb [SB] LEN_ERR packets:        3
+# UVM_INFO cmac_scoreboard.sv(382) @ 9180040: uvm_test_top.env.cmac_sb [SB] Discarded by resets:    40
+# UVM_INFO cmac_scoreboard.sv(383) @ 9180040: uvm_test_top.env.cmac_sb [SB] Register reads checked: 641
+# UVM_INFO cmac_scoreboard.sv(384) @ 9180040: uvm_test_top.env.cmac_sb [SB] Register errors:        0
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   35
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     6
+# [STARTING_SEQ]     1
+# [TEST_DONE]     1
+# [len_err_w1c]     1
+# [run_phase]    16
+# [uvm_reg_bit_bash_seq]     1
+# [uvm_reg_hw_reset_seq]     6
+# ** Note: $finish    : C:/questasim64_2021.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 9180040 ns  Iteration: 61  Instance: /tb_top
+# Break in Task uvm_pkg/uvm_root::run_test at C:/questasim64_2021.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# Stopped at C:/questasim64_2021.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# End time: 15:04:05 on Nov 27,2026, Elapsed time: 0:41:44
+# Errors: 0, Warnings: 0
+# ================ CMAC regression: cplx4m ================

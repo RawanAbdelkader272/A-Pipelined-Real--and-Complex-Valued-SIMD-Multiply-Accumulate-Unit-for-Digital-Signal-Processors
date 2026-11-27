@@ -1,0 +1,13 @@
+// bring-up testbench (Phase 2, no UVM): DPI-C model, RTL, bench
+../cmac_dpi_pkg.sv
+../../model/c/cmac_model.c
+../../model/c/cmac_dpi.c
+../../rtl/cmac_pkg.sv
+../../rtl/cmac_lane.sv
+../../rtl/cmac_router.sv
+../../rtl/cmac_combine.sv
+../../rtl/cmac_round.sv
+../../rtl/cmac_fifo.sv
+../../rtl/cmac_csr.sv
+../../rtl/cmac_top.sv
+cmac_bringup_tb.sv
