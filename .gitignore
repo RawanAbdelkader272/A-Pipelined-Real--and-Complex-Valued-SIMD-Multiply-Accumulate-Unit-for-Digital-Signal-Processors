@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------- QuestaSim
+work/
+*.wlf
+wlf*
+transcript
+*.vstf
+*.cr.mti
+*.mpf
+modelsim.ini
+covhtmlreport/
+certe_dump.xml
+# per-build regression logs (regress.do); the merged reports tb/cmac_final.txt and tb/cmac_merged.txt are kept
+tb/*.log
+*.dbg
+# coverage databases (binary, tool-version specific); the text report tb/cmac_final.txt is kept
+*.ucdb
+
+# ------------------------------------------------------- reference model
+# rebuilt by model/run_model_tests.py; the sign-off log is kept as evidence
+model/build/*
+!model/build/full_run.log
+__pycache__/
+*.pyc
+*.o
+*.so
+
+# ------------------------------------------------------------------ Vivado
+.Xil/
+*.jou
+vivado*.log
+vivado*.str
+usage_statistics_webtalk.*
+# checkpoints are large; the .rpt files and ppa_summary.md in syn/out/ are kept
+*.dcp
+
+# ------------------------------------------------------------------ editors
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
