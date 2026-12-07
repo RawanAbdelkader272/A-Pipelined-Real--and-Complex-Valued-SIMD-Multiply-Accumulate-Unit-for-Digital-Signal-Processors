@@ -5,7 +5,7 @@ A 4-lane fixed-point (Q1.15) multiply-accumulate unit in synthesizable SystemVer
 | | |
 |---|---|
 | **Documentation** | **[`CMAC_doc.pdf`](CMAC_doc.pdf)**: the full technical report. It covers the arithmetic, the RTL architecture, the UVM methodology, the verification plan, the complete coverage analysis and the Vivado synthesis flow. |
-| **Coverage report** | **[`tb/cmac_final.txt`](tb/cmac_final.txt)**: the merged QuestaSim coverage report of all four builds, with the reviewed exclusions applied. Every coverage number below and in the PDF comes from this file ([how to check them](#check-the-coverage-yourself)). |
+| **Coverage report** | **[`tb/cmac_final.txt`](tb/cmac_final.txt)**: the merged QuestaSim coverage report of all four builds, with the reviewed exclusions applied. Every coverage number below and in the PDF comes from this file ([how to check them]|
 
 ![CMAC top-level architecture](figures/fig01_cmac_architecture.png)
 
@@ -27,30 +27,15 @@ A 4-lane fixed-point (Q1.15) multiply-accumulate unit in synthesizable SystemVer
 | DUT code coverage (statement, branch, condition, expression, toggle) | 100 %, with 161 reviewed exclusions |
 | Golden model | bit-exact against an independent Python model on 10⁶ random packets ([`model/build/full_run.log`](model/build/full_run.log)) |
 
-### Check the coverage yourself
-
-[`tb/cmac_final.txt`](tb/cmac_final.txt) is the plain-text output of `vcover report -details -annotate` on the merged database. It is about 1 MB, so if GitHub doesn't preview it, use **Raw** or **Download**. Search for:
-
-| Result | Where in `tb/cmac_final.txt` |
-|---|---|
-| Functional coverage 99.96 % | the line `TOTAL COVERGROUP COVERAGE` |
-| Cover directives 100 % (52 of 52) | the line `TOTAL DIRECTIVE COVERAGE` |
-| DUT code coverage 100 % | the `=== Instance: /tb_top/DUT...` sections: every summary row (Statements, Branches, Conditions, Expressions, Toggles, Assertions) reads 100.00 % |
-| Every bin and its hit count | the `Covergroup` sections, one per covergroup |
-
-The last line of the file, `Total Coverage By Instance`, also counts the testbench's own interfaces and packages, so it is lower than the DUT figure.
-
 ## Synthesis (AMD Vivado, ZCU104)
 
-The RTL is generic, synthesizable SystemVerilog for the Zynq UltraScale+ **XCZU7EV-FFVC1156-2-E** (ZCU104). Each lane follows the DSP48E2 inference templates, so that its pre-adder, multiplier and accumulator map onto one DSP slice. [`syn/`](syn) runs out-of-context synthesis, placement and routing for all four builds at **300 MHz**. It writes the utilization, timing, DSP-mapping and power reports to `syn/out/<build>/`, and a summary table to `syn/out/ppa_summary.md` and `.csv`.
+The RTL is generic, synthesizable SystemVerilog for the Zynq UltraScale+ **XCZU7EV-FFVC1156-2-E** (ZCU104). Each lane follows the DSP48E2 inference templates, so that its pre-adder, multiplier and accumulator map onto one DSP slice. [`syn/`](syn) runs out-of-context synthesis, placement and routing for all four builds at **300 MHz**. 
 
 ```bash
 cd syn
-./run_vivado.sh                 # Linux: all four builds (source Vivado's settings64.sh first)
+./run_vivado.sh                 # all four builds (source Vivado's settings64.sh first)
 ./run_vivado.sh simd3m cplx3m   # only the builds named
 ```
-
-On Windows, run `run_vivado.bat` from a shell with Vivado on the PATH. The ports use the `s_axis_`, `m_axis_` and `s_axi_` prefixes that Vivado recognizes as AXI4-Stream and AXI4-Lite interfaces, which makes CMAC straightforward to package for a Zynq UltraScale+ block design.
 
 ## Repository structure
 
@@ -104,8 +89,6 @@ All scripts use paths relative to their own folder.
 cd tb
 vsim -do run.do
 ```
-
-This compiles the RTL and testbench (`+define+SIM +cover`), loads the golden model with `-sv_lib cmac_model`, runs the 15-phase `cmac_test` and opens the waveforms. To simulate another build, add generics to the `vsim` line in `run.do`:
 
 | Build | Generics |
 |---|---|
