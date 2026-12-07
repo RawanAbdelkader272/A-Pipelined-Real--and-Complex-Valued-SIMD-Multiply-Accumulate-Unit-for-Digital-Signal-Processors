@@ -2,6 +2,8 @@
 
 A 4-lane fixed-point (Q1.15) multiply-accumulate unit in synthesizable SystemVerilog, written for the DSP48E2 slices of the AMD Zynq UltraScale+ XCZU7EV (ZCU104 board). The same four multiplier lanes compute four real MACs (`REAL4`), a 4-term dot product (`DOT4`), or one complex MAC with or without conjugation (`CPLX`, `CPLX_CONJ`). The unit is verified with a UVM testbench, a register model (RAL), a bit-exact C golden model called through DPI-C, SystemVerilog assertions, and functional and code coverage.
 
+CMAC evolved from an earlier prototype, [Pipelined-Complex-Multiply-Accumulator](https://github.com/RawanAbdelkader272/Pipelined-Complex-Multiply-Accumulator): a fixed-function Verilog design with one pipelined complex multiplier and an accumulator, checked by a self-checking testbench against a MATLAB reference.
+
 | | |
 |---|---|
 | **Documentation** | **[`CMAC_doc.pdf`](CMAC_doc.pdf)**: the full technical report. It covers the arithmetic, the RTL architecture, the UVM methodology, the verification plan, the complete coverage analysis and the Vivado synthesis flow. |
