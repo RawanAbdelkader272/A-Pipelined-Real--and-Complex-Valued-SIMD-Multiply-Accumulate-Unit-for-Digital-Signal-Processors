@@ -7,7 +7,7 @@ CMAC evolved from an earlier prototype, [Pipelined-Complex-Multiply-Accumulator]
 | | |
 |---|---|
 | **Documentation** | **[`CMAC_doc.pdf`](CMAC_doc.pdf)**: the full technical report. It covers the arithmetic, the RTL architecture, the UVM methodology, the verification plan, the complete coverage analysis and the Vivado synthesis flow. |
-| **Coverage report** | **[`tb/cmac_final.txt`](tb/cmac_final.txt)**: the merged QuestaSim coverage report of all four builds, with the reviewed exclusions applied. Every coverage number below and in the PDF comes from this file ([how to check them]|
+| **Coverage report** | **[`tb/cmac_final.txt`](tb/cmac_final.txt)**: the merged QuestaSim coverage report of all four builds, with the reviewed exclusions applied.|
 
 ![CMAC top-level architecture](figures/fig01_cmac_architecture.png)
 
