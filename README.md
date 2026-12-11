@@ -140,5 +140,4 @@ See [Synthesis (AMD Vivado, ZCU104)](#synthesis-amd-vivado-zcu104).
 
 ## Author
 
-**Rawan Mansour Abdelrahman Abdelkader** designed, verified and documented this project.
-GitHub: [RawanAbdelkader272](https://github.com/RawanAbdelkader272) · Email: rawan.abdelkader2722@gmail.com
+**Rawan Mansour Abdelrahman Abdelkader** · Email: rawan.abdelkader2722@gmail.com
